@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Welcome Screen -->
+  <div id="welcome" class="screen active">
+    <div class="content">
+      <h1>Hi, my love ❤️</h1>
+      <button onclick="nextScreen('q1')">Start Our Journey</button>
+    </div>
+  </div>
+
+  <!-- Question 1 -->
+  <div id="q1" class="screen">
+    <div class="content">
+      <h2>Do you remember how we first met?</h2>
+      <button onclick="nextScreen('memory1')">❤️ Yes</button>
+      <button onclick="nextScreen('memory1')">😊 Of course I do</button>
+    </div>
+  </div>
+
+  <!-- Memory 1 -->
+  <div id="memory1" class="screen memory">
+    <img src="photos/photo1.jpg" alt="Memory">
+    <p>One of my favorite smiles.</p>
+    <button onclick="nextScreen('q2')">Continue →</button>
+  </div>
+
+  <!-- Question 2 -->
+  <div id="q2" class="screen">
+    <div class="content">
+      <h2>Who loves the other more?</h2>
+      <button onclick="nextScreen('memory2')">You ❤️</button>
+      <button onclick="nextScreen('memory2')">Me ❤️</button>
+      <button onclick="nextScreen('memory2')">Both of us equally 💕</button>
+    </div>
+  </div>
+
+  <!-- Memory 2 -->
+  <div id="memory2" class="screen memory">
+    <img src="photos/photo2.jpg" alt="Memory">
+    <p>Every picture reminds me why I chose you.</p>
+    <button onclick="nextScreen('q3')">Continue →</button>
+  </div>
+
+  <!-- Question 3 -->
+  <div id="q3" class="screen">
+    <div class="content">
+      <h2>What's your favorite thing about us?</h2>
+      <button onclick="nextScreen('memory3')">Our conversations</button>
+      <button onclick="nextScreen('memory3')">Our dreams</button>
+      <button onclick="nextScreen('memory3')">Everything ❤️</button>
+    </div>
+  </div>
+
+  <!-- Memory 3 -->
+  <div id="memory3" class="screen memory">
+    <img src="photos/photo3.jpg" alt="Memory">
+    <p>Distance may separate us, but love keeps us together.</p>
+    <button onclick="nextScreen('final')">Continue →</button>
+  </div>
+
+  <!-- Final Screen -->
+  <div id="final" class="screen">
+    <div class="content letter">
+      <h2>To the woman I love ❤️</h2>
+      <p>
+        Every question you answered reminds me how special what we have is.
+        You make my days brighter, my dreams bigger, and my heart happier.
+        No matter the distance or the challenges we face, I'll keep choosing you.
+        Thank you for being part of my life.
+        I can't wait for the day we no longer have to count the miles between us.
+        I love you more than words can ever express. ❤️
+      </p>
+      <button onclick="showHearts()">I Love You Forever ❤️</button>
+    </div>
+  </div>
+
+  <!-- Hearts overlay -->
+  <div id="hearts"></div>
+  <div id="forever" class="hidden">
+    Forever and Always, ❤️ [ELO]
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
